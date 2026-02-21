@@ -1,0 +1,27 @@
+{
+	"name": "innerjs",
+	"version": "0.1.0",
+	"description": "Safe scripting language runtime - parse, interpret, call functions, return typed values with hard limits",
+	"author": "Adam Eisfeld",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"files": ["dist"],
+	"scripts": {
+		"build": "tsc",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"demo": "npm run build && cd demo && npm install && npm run dev",
+		"prepublishOnly": "npm run build"
+	},
+	"keywords": ["scripting", "interpreter", "safe", "runtime"],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/adameisfeld/innerjs.git"
+	},
+	"homepage": "https://github.com/adameisfeld/innerjs#readme",
+	"devDependencies": {
+		"typescript": "^5.3.3",
+		"vitest": "^1.2.0"
+	}
+}

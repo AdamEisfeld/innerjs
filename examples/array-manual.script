@@ -1,0 +1,9 @@
+function buildArray(n) {
+  let arr = [];
+  for (let i = 0; i < n; i = i + 1) {
+    arr[i] = i * 2;
+  }
+  let first = arr[0];
+  let last = arr[n - 1];
+  return { len: n, first: first, last: last };
+}

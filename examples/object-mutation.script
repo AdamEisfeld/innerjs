@@ -1,0 +1,7 @@
+function makePoint(x, y) {
+  let p = {};
+  p.x = x;
+  p.y = y;
+  p.sum = x + y;
+  return p;
+}
